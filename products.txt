@@ -1,0 +1,5 @@
+101 Keyboard 899 80
+102 Monitor 12999 100
+103 Mouse 499 10
+104 USB 699 100
+34 mouse 400 5
